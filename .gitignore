@@ -1,0 +1,40 @@
+# Maven
+target/
+*.war
+*.jar
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+tomcat/logs/
+tomcat/temp/
+tomcat/work/
+
+# Runtime files
+cookies.txt
+cookies2.txt
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Application data
+~/pahana_edu_data/
+
+# Claude AI files (do not commit)
+.claude/
+.claude.md
+CLAUDE.md
